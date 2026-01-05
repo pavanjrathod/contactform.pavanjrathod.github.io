@@ -1,0 +1,62 @@
+.rectangle{
+    width: 200px;
+    height:25px;
+    border:2px solid black;
+    border-radius: 5px;
+}
+.rectangle{
+    position: relative;
+    top: 10px;
+    bottom: 20px;
+}
+.circle{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border:2px solid black
+}
+.option{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.option1{
+    display:flex;
+    align-items: center;
+    gap: 10px;
+}
+.skills{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.square{
+    width: 15px;
+    height: 15px;
+    border-radius: 2px;
+    border: 2px solid black;
+}
+.box{
+    border:2px solid black;
+    border-radius:1.5%;
+    width:40%;
+    height:20%;
+}
+.submitbox{
+    border: 2px solid black;
+    border-radius: 1px;
+    height: auto;
+    width: 90px;
+    background-color:lightgray;
+    
+}
+.submit{
+    display: flex;
+    padding-top: 20px;
+    align-items: right;
+}
+
+label{
+    display: block;
+    margin-bottom: 10px;
+}
